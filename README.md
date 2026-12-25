@@ -1,5 +1,11 @@
 # Ví nhỏ thông minh
 
+<p align="left">
+  <a href="https://github.com/hongphuc-git/vi-nho-thong-minh/stargazers"><img src="https://img.shields.io/github/stars/hongphuc-git/vi-nho-thong-minh?style=flat&color=6aa6f8" alt="Stars" /></a>
+  <img src="https://img.shields.io/badge/Language-Vue%20%2B%20TypeScript-6aa6f8?style=flat" alt="Vue%20%2B%20TypeScript" />
+  <a href="https://github.com/hongphuc-git"><img src="https://img.shields.io/badge/Author-Hongphuc%20Nguyen-0e75b6?style=flat&logo=github" alt="Author" /></a>
+</p>
+
 Website cho bộ công cụ giáo dục tài chính cá nhân dành cho học sinh THCS.
 
 ## Công nghệ
@@ -234,3 +240,8 @@ Thang chữ dùng chung trong `src/scrapbook.css`: chú thích 14px, nhãn/nút 
 Tham khảo: https://design-system.service.gov.uk/styles/paragraphs/ và https://design.homeoffice.gov.uk/design-system/styles/typography . Đây là thang điều chỉnh cho website, không phải tuyên bố đã đạt chuẩn truy cập.
 
 Chủ dự án tự tải lại và xem trên màn hình 360px, 390px, 768px và máy tính; phóng to trình duyệt 200%; kiểm tra menu cuộn ngang, các nút, chú thích ảnh, nhãn trong minh họa, bảng hồ sơ, mục lục video và hộp thoại hướng dẫn. Agent không chạy ứng dụng, build, lint, format hoặc kiểm thử.
+
+<!-- star-callout -->
+---
+
+⭐ **Ủng hộ dự án:** Nếu kho mã nguồn này hữu ích cho việc học tập hoặc công việc của bạn, hãy tặng repo một **Star** và theo dõi [@hongphuc-git](https://github.com/hongphuc-git) để cập nhật các phiên bản mới. Hoàn toàn tự nguyện — mã nguồn luôn mở cho mọi người tham khảo.
